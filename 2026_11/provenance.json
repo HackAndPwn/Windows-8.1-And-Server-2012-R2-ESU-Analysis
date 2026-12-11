@@ -1,0 +1,11 @@
+{
+  "kb": "KB5135582",
+  "officialProduct": "Windows Server 2012 R2",
+  "releaseDate": "2026-11-06",
+  "manifest": "amd64_microsoft-windows-s..edsecurityupdatesai_31bf3856ad364e35_6.3.9600.23474_none_599e43d1f64d0fce.manifest",
+  "manifestSha256": "427c72f54db53870757466b894340680ba0dd43ab31a2cd8c38f2fab24e80f7d",
+  "packageSha256": "dd74b0998a94fd2b73d051fe9311d256d8f055400641a1dbfdba26949fc041ea",
+  "source": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows8.1-kb5135582-x64_98a63a02649676c01051509d1be9a52924eaae0d.msu",
+  "registryFiles": "Statically generated from the signed-package manifest identity and SHA256 using the established October export format; not captured from a running or installation-tested system.",
+  "win81Applicability": "Unverified; this folder does not replace the working Win81 package sequence."
+}
