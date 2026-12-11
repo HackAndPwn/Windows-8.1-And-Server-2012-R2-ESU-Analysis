@@ -1,0 +1,18 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5062067",
+  "architecture": "x64",
+  "id": "3b116962-5d84-4dd5-81e5-6a0bb4c6ebf3",
+  "title": "2025-07 Security and Quality Rollup for .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 for Windows Server 2012 R2 for x64 (KB5062157)",
+  "bundleKb": "KB5062157",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/updt/2025/06/windows8.1-kb5062067-x64-ndp48_e595e04799388e0d16f86b8cca03c839e4575f3b.msu",
+  "fileName": "windows8.1-kb5062067-x64-ndp48_e595e04799388e0d16f86b8cca03c839e4575f3b.msu",
+  "expectedSha1": "e595e04799388e0d16f86b8cca03c839e4575f3b",
+  "catalogSha256": "",
+  "expectedBytes": 61234493,
+  "sizeSource": "Official download endpoint HTTP range total length",
+  "archivePath": "Archive/HistoricalMSU/2025_06/windows8.1-kb5062067-x64-ndp48_e595e04799388e0d16f86b8cca03c839e4575f3b.msu",
+  "sha256": "de6694d6faad7bedc4c1fa0d5946b7ea27f253cd32f128746406bd73e6526ca2",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

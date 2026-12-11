@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5053887",
+  "architecture": "x64",
+  "id": "0aabf519-6b6b-42d7-810a-cafa709d352f",
+  "title": "2025-03 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5053887)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2025/03/windows8.1-kb5053887-x64_bfcd076349572304fbb0877418db91915a574855.msu",
+  "fileName": "windows8.1-kb5053887-x64_bfcd076349572304fbb0877418db91915a574855.msu",
+  "expectedSha1": "bfcd076349572304fbb0877418db91915a574855",
+  "catalogSha256": "",
+  "expectedBytes": 624348523,
+  "archivePath": "Archive/HistoricalMSU/2025_03/windows8.1-kb5053887-x64_bfcd076349572304fbb0877418db91915a574855.msu",
+  "sha256": "913f43a2fe479eaeadc94bc102c555a4b09fd793d705beed4887e510f4ec2b0d",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
