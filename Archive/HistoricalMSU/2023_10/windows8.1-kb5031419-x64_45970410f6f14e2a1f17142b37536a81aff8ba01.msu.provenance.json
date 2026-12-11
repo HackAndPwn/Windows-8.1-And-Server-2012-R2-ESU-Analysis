@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5031419",
+  "architecture": "x64",
+  "id": "30eef15c-467f-41c8-a20c-7e60e44da80e",
+  "title": "2023-10 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5031419)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/10/windows8.1-kb5031419-x64_45970410f6f14e2a1f17142b37536a81aff8ba01.msu",
+  "fileName": "windows8.1-kb5031419-x64_45970410f6f14e2a1f17142b37536a81aff8ba01.msu",
+  "expectedSha1": "45970410f6f14e2a1f17142b37536a81aff8ba01",
+  "catalogSha256": "",
+  "expectedBytes": 613264949,
+  "archivePath": "Archive/HistoricalMSU/2023_10/windows8.1-kb5031419-x64_45970410f6f14e2a1f17142b37536a81aff8ba01.msu",
+  "sha256": "9ceb8502cd9b73f5eb08a352ea754526780f860173cf876ff08314f232e4b02c",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

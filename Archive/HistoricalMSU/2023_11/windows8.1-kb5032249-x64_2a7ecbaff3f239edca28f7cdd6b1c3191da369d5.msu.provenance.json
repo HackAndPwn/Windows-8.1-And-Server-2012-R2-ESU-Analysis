@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5032249",
+  "architecture": "x64",
+  "id": "ea8d0b6b-920e-454e-a1fc-34f4926c7fc2",
+  "title": "2023-11 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5032249)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/11/windows8.1-kb5032249-x64_2a7ecbaff3f239edca28f7cdd6b1c3191da369d5.msu",
+  "fileName": "windows8.1-kb5032249-x64_2a7ecbaff3f239edca28f7cdd6b1c3191da369d5.msu",
+  "expectedSha1": "2a7ecbaff3f239edca28f7cdd6b1c3191da369d5",
+  "catalogSha256": "",
+  "expectedBytes": 614687600,
+  "archivePath": "Archive/HistoricalMSU/2023_11/windows8.1-kb5032249-x64_2a7ecbaff3f239edca28f7cdd6b1c3191da369d5.msu",
+  "sha256": "5d8ffea81997400435cde8322dbf9ed28ca40bc2f2b5ef801663ef289056990a",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
