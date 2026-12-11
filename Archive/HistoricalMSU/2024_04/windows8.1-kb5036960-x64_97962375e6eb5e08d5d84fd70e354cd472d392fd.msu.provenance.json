@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5036960",
+  "architecture": "x64",
+  "id": "53116cdc-a174-4948-964c-75cc39c0f579",
+  "title": "2024-04 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5036960)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2024/04/windows8.1-kb5036960-x64_97962375e6eb5e08d5d84fd70e354cd472d392fd.msu",
+  "fileName": "windows8.1-kb5036960-x64_97962375e6eb5e08d5d84fd70e354cd472d392fd.msu",
+  "expectedSha1": "97962375e6eb5e08d5d84fd70e354cd472d392fd",
+  "catalogSha256": "",
+  "expectedBytes": 621162239,
+  "archivePath": "Archive/HistoricalMSU/2024_04/windows8.1-kb5036960-x64_97962375e6eb5e08d5d84fd70e354cd472d392fd.msu",
+  "sha256": "60bd2c170ecc1d17487dba23e32acbefe9126c4c185a508f07a992740453c2d6",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
