@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5034819",
+  "architecture": "x64",
+  "id": "ea183b7a-e9c9-4449-9edc-4b798ba6c376",
+  "title": "2024-02 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5034819)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2024/02/windows8.1-kb5034819-x64_e5755b1a842cdc746271dfed130a91961efac194.msu",
+  "fileName": "windows8.1-kb5034819-x64_e5755b1a842cdc746271dfed130a91961efac194.msu",
+  "expectedSha1": "e5755b1a842cdc746271dfed130a91961efac194",
+  "catalogSha256": "",
+  "expectedBytes": 614600180,
+  "archivePath": "Archive/HistoricalMSU/2024_02/windows8.1-kb5034819-x64_e5755b1a842cdc746271dfed130a91961efac194.msu",
+  "sha256": "8498439d8a7450c8755f2bc9f5340ab9da17f615406472e131cf0a81c609cc6b",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
