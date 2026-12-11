@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5041828",
+  "architecture": "x64",
+  "id": "b32b2e3a-04d2-4430-abed-0e7d0702b7e5",
+  "title": "2024-08 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5041828)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2024/08/windows8.1-kb5041828-x64_78a874c2f777d89bf6f3c8ea82ed00c1300bbf61.msu",
+  "fileName": "windows8.1-kb5041828-x64_78a874c2f777d89bf6f3c8ea82ed00c1300bbf61.msu",
+  "expectedSha1": "78a874c2f777d89bf6f3c8ea82ed00c1300bbf61",
+  "catalogSha256": "",
+  "expectedBytes": 622495723,
+  "archivePath": "Archive/HistoricalMSU/2024_08/windows8.1-kb5041828-x64_78a874c2f777d89bf6f3c8ea82ed00c1300bbf61.msu",
+  "sha256": "b95d826b5959e62f3ff483946210e229f666d8f277704d21d5f65b0e6947f546",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}

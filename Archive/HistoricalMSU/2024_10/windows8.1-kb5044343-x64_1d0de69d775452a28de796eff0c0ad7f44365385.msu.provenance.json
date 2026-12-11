@@ -1,0 +1,16 @@
+{
+  "repository": "Windows-8.1-And-Server-2012-R2-ESU-Analysis",
+  "kb": "KB5044343",
+  "architecture": "x64",
+  "id": "c25b3f65-8bb9-4940-b37a-d1a42a14a7a7",
+  "title": "2024-10 Security Monthly Quality Rollup for Windows Server 2012 R2 for x64-based Systems (KB5044343)",
+  "sourceUrl": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2024/10/windows8.1-kb5044343-x64_1d0de69d775452a28de796eff0c0ad7f44365385.msu",
+  "fileName": "windows8.1-kb5044343-x64_1d0de69d775452a28de796eff0c0ad7f44365385.msu",
+  "expectedSha1": "1d0de69d775452a28de796eff0c0ad7f44365385",
+  "catalogSha256": "",
+  "expectedBytes": 623755127,
+  "archivePath": "Archive/HistoricalMSU/2024_10/windows8.1-kb5044343-x64_1d0de69d775452a28de796eff0c0ad7f44365385.msu",
+  "sha256": "ea5276162c355da11bd6941b0301596c6b2b9ff93e47472b07a23b93b690d95e",
+  "catalogDigestVerified": true,
+  "verification": "Official Catalog download size and SHA1 matched; SHA256 recorded. Archived for reference, not an applicability or installation certification."
+}
